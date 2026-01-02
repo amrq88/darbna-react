@@ -1,0 +1,157 @@
+.content-card {
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.content-card-horizontal {
+  display: flex;
+  flex-direction: row;
+}
+
+.content-card-thumbnail {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+.content-card-horizontal .content-card-thumbnail {
+  width: 150px;
+  height: 150px;
+  flex-shrink: 0;
+}
+
+.content-card-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content-card-youtube-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: rgba(255, 0, 0, 0.8);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* RTL Support */
+[dir="rtl"] .content-card-youtube-badge {
+  right: auto;
+  left: 8px;
+}
+
+[dir="rtl"] .content-card-horizontal {
+  flex-direction: row-reverse;
+}
+
+.content-card-body {
+  padding: 16px;
+  flex: 1;
+}
+
+.content-card-category {
+  display: inline-block;
+  font-size: 12px;
+  color: #0066FF;
+  background-color: #E5F2FF;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.content-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 8px 0;
+  color: #000;
+}
+
+.content-card-description {
+  font-size: 14px;
+  color: #8E8E93;
+  margin: 8px 0;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.content-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.content-card-stats {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: #8E8E93;
+}
+
+.content-card-rating,
+.content-card-views {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.content-card-favorite {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+  transition: transform 0.2s;
+}
+
+.content-card-favorite:hover {
+  transform: scale(1.2);
+}
+
+.content-card-favorite.favorited {
+  animation: heartBeat 0.3s;
+}
+
+@keyframes heartBeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+}
+
+/* Dark Mode */
+html.dark-mode .content-card {
+  background: #2a2a2a;
+}
+
+html.dark-mode .content-card-body {
+  background: #2a2a2a;
+}
+
+html.dark-mode .content-card-title {
+  color: #ffffff;
+}
+
+html.dark-mode .content-card-description {
+  color: #cccccc;
+}
+
+html.dark-mode .content-card-stats {
+  color: #8E8E93;
+}
+
+html.dark-mode .content-card-category {
+  background-color: rgba(0, 102, 255, 0.2);
+  color: #0066FF;
+}
+

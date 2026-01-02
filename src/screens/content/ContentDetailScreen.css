@@ -1,0 +1,27 @@
+.content-detail-screen {
+  min-height: 100vh;
+  background-color: #F2F2F7;
+  padding: 20px;
+}
+
+.content-detail-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.back-button {
+  background: white;
+  border: 2px solid #E5E5EA;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.back-button:hover {
+  border-color: #0066FF;
+  background-color: #E5F2FF;
+}
+

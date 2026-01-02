@@ -1,0 +1,12 @@
+.content-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.content-list-empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: #8E8E93;
+}
+

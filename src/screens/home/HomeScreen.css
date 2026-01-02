@@ -1,0 +1,39 @@
+.home-screen {
+  min-height: 100vh;
+  background-color: #F2F2F7;
+  padding: 20px;
+}
+
+.home-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.home-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: #000;
+}
+
+.home-section {
+  margin-bottom: 48px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #000;
+}
+
+/* Dark Mode */
+html.dark-mode .home-screen {
+  background-color: #1a1a1a;
+}
+
+html.dark-mode .home-title,
+html.dark-mode .section-title {
+  color: #ffffff;
+}
+

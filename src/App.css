@@ -1,0 +1,396 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #F2F2F7;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* RTL Layout Support */
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="ltr"] {
+  direction: ltr;
+  text-align: left;
+}
+
+/* RTL-specific adjustments */
+[dir="rtl"] .content-card-footer,
+[dir="rtl"] .category-card-body,
+[dir="rtl"] .profile-actions {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .content-card-stats,
+[dir="rtl"] .content-detail-meta {
+  flex-direction: row-reverse;
+}
+
+/* Ensure proper text alignment for RTL */
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] p,
+[dir="rtl"] span {
+  text-align: right;
+}
+
+[dir="ltr"] h1,
+[dir="ltr"] h2,
+[dir="ltr"] h3,
+[dir="ltr"] p,
+[dir="ltr"] span {
+  text-align: left;
+}
+
+/* Global Font Size Settings */
+html[data-font-size="small"] {
+  font-size: 14px;
+}
+
+html[data-font-size="small"] body,
+html[data-font-size="small"] p,
+html[data-font-size="small"] span:not(.font-size-letter),
+html[data-font-size="small"] div,
+html[data-font-size="small"] a,
+html[data-font-size="small"] button {
+  font-size: 14px;
+}
+
+html[data-font-size="small"] h1 { font-size: 24px; }
+html[data-font-size="small"] h2 { font-size: 20px; }
+html[data-font-size="small"] h3 { font-size: 18px; }
+
+html[data-font-size="medium"] {
+  font-size: 16px;
+}
+
+html[data-font-size="medium"] body,
+html[data-font-size="medium"] p,
+html[data-font-size="medium"] span:not(.font-size-letter),
+html[data-font-size="medium"] div,
+html[data-font-size="medium"] a,
+html[data-font-size="medium"] button {
+  font-size: 16px;
+}
+
+html[data-font-size="medium"] h1 { font-size: 32px; }
+html[data-font-size="medium"] h2 { font-size: 24px; }
+html[data-font-size="medium"] h3 { font-size: 20px; }
+
+html[data-font-size="large"] {
+  font-size: 18px;
+}
+
+html[data-font-size="large"] body,
+html[data-font-size="large"] p,
+html[data-font-size="large"] span:not(.font-size-letter),
+html[data-font-size="large"] div,
+html[data-font-size="large"] a,
+html[data-font-size="large"] button {
+  font-size: 18px;
+}
+
+html[data-font-size="large"] h1 { font-size: 36px; }
+html[data-font-size="large"] h2 { font-size: 28px; }
+html[data-font-size="large"] h3 { font-size: 24px; }
+
+html[data-font-size="extra-large"] {
+  font-size: 20px;
+}
+
+html[data-font-size="extra-large"] body,
+html[data-font-size="extra-large"] p,
+html[data-font-size="extra-large"] span,
+html[data-font-size="extra-large"] div,
+html[data-font-size="extra-large"] a,
+html[data-font-size="extra-large"] button {
+  font-size: 20px;
+}
+
+html[data-font-size="extra-large"] h1 { font-size: 40px; }
+html[data-font-size="extra-large"] h2 { font-size: 32px; }
+html[data-font-size="extra-large"] h3 { font-size: 28px; }
+
+/* Global Dark Mode - Matching Profile Page Style */
+html.dark-mode,
+html.dark-mode body {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+}
+
+html.dark-mode .layout-main {
+  background-color: #1a1a1a !important;
+}
+
+/* Navigation Bar Dark Mode */
+html.dark-mode .layout-nav {
+  background: #2a2a2a !important;
+  border-top-color: #444444 !important;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.3) !important;
+}
+
+html.dark-mode .nav-link {
+  color: #8E8E93 !important;
+}
+
+html.dark-mode .nav-link:hover,
+html.dark-mode .nav-link.active {
+  color: #0066FF !important;
+}
+
+/* Cards and Containers */
+html.dark-mode .profile-container,
+html.dark-mode .accessibility-container,
+html.dark-mode .card,
+html.dark-mode .content-card,
+html.dark-mode .category-card,
+html.dark-mode .content-detail,
+html.dark-mode .home-screen,
+html.dark-mode .categories-screen,
+html.dark-mode .search-screen,
+html.dark-mode .favorites-screen {
+  background: #2a2a2a !important;
+  color: #ffffff !important;
+}
+
+/* Content Card Body */
+html.dark-mode .content-card-body {
+  background: #2a2a2a !important;
+}
+
+html.dark-mode .category-card-body {
+  background: #2a2a2a !important;
+}
+
+/* Text Colors */
+html.dark-mode .profile-title,
+html.dark-mode .profile-section-title,
+html.dark-mode .accessibility-title,
+html.dark-mode .profile-info-value,
+html.dark-mode .home-title,
+html.dark-mode .section-title,
+html.dark-mode .content-card-title,
+html.dark-mode .category-card-name,
+html.dark-mode .content-detail-title,
+html.dark-mode h1,
+html.dark-mode h2,
+html.dark-mode h3,
+html.dark-mode h4,
+html.dark-mode h5,
+html.dark-mode h6 {
+  color: #ffffff !important;
+}
+
+html.dark-mode p,
+html.dark-mode span,
+html.dark-mode div,
+html.dark-mode a,
+html.dark-mode button,
+html.dark-mode label {
+  color: #ffffff !important;
+}
+
+html.dark-mode .profile-info-label,
+html.dark-mode .input-label,
+html.dark-mode .content-card-description,
+html.dark-mode .category-card-description,
+html.dark-mode .content-card-stats,
+html.dark-mode .content-detail-meta {
+  color: #cccccc !important;
+}
+
+/* Borders and Separators */
+html.dark-mode .profile-info-separator,
+html.dark-mode .profile-section,
+html.dark-mode .accessibility-setting-item,
+html.dark-mode .content-card,
+html.dark-mode .category-card {
+  border-bottom-color: #444444 !important;
+  border-color: #444444 !important;
+}
+
+/* Inputs and Form Elements */
+html.dark-mode .input,
+html.dark-mode select,
+html.dark-mode textarea {
+  background-color: #3a3a3a !important;
+  color: #ffffff !important;
+  border-color: #555555 !important;
+}
+
+html.dark-mode .input:focus,
+html.dark-mode select:focus,
+html.dark-mode textarea:focus {
+  border-color: #0066FF !important;
+  background-color: #3a3a3a !important;
+}
+
+html.dark-mode .input-disabled {
+  background-color: #2a2a2a !important;
+  color: #8E8E93 !important;
+}
+
+/* Buttons */
+html.dark-mode .btn-outline {
+  border-color: #0066FF !important;
+  color: #0066FF !important;
+  background-color: transparent !important;
+}
+
+html.dark-mode .btn-outline:hover {
+  background-color: #0066FF !important;
+  color: #ffffff !important;
+}
+
+html.dark-mode .btn-secondary {
+  background-color: #5856D6 !important;
+  color: #ffffff !important;
+}
+
+/* Category Tags and Badges */
+html.dark-mode .content-card-category,
+html.dark-mode .category-card-count {
+  background-color: rgba(0, 102, 255, 0.2) !important;
+  color: #0066FF !important;
+}
+
+html.dark-mode .category-card-featured {
+  background-color: rgba(255, 149, 0, 0.2) !important;
+  color: #FF9500 !important;
+}
+
+/* Search Screen */
+html.dark-mode .search-screen {
+  background-color: #1a1a1a !important;
+}
+
+html.dark-mode .search-input {
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+  border-color: #444444 !important;
+}
+
+/* Home Screen */
+html.dark-mode .home-screen {
+  background-color: #1a1a1a !important;
+}
+
+/* Categories Screen */
+html.dark-mode .categories-screen {
+  background-color: #1a1a1a !important;
+}
+
+/* Category Content Screen */
+html.dark-mode .category-content-screen {
+  background-color: #1a1a1a !important;
+}
+
+html.dark-mode .category-content-title {
+  color: #ffffff !important;
+}
+
+/* Favorites Screen */
+html.dark-mode .favorites-screen {
+  background-color: #1a1a1a !important;
+}
+
+/* Content Detail Screen */
+html.dark-mode .content-detail-screen {
+  background-color: #1a1a1a !important;
+}
+
+html.dark-mode .back-button {
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+  border-color: #444444 !important;
+}
+
+html.dark-mode .back-button:hover {
+  border-color: #0066FF !important;
+  background-color: rgba(0, 102, 255, 0.1) !important;
+}
+
+/* Statistics Cards */
+html.dark-mode .stat-item {
+  background: linear-gradient(135deg, #0066FF 0%, #0047B3 100%) !important;
+  color: #ffffff !important;
+}
+
+/* Links */
+html.dark-mode a {
+  color: #0066FF !important;
+}
+
+html.dark-mode a:hover {
+  color: #0052CC !important;
+}
+
+/* Global High Contrast */
+html.high-contrast,
+html.high-contrast body {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+html.high-contrast * {
+  border-color: #000000 !important;
+}
+
+html.high-contrast .profile-container,
+html.high-contrast .accessibility-container,
+html.high-contrast .card {
+  background: #ffffff !important;
+  border: 2px solid #000000 !important;
+  color: #000000 !important;
+}
+
+html.high-contrast .profile-title,
+html.high-contrast .profile-section-title,
+html.high-contrast .accessibility-title,
+html.high-contrast h1,
+html.high-contrast h2,
+html.high-contrast h3,
+html.high-contrast p,
+html.high-contrast span {
+  color: #000000 !important;
+}
+
+html.high-contrast .btn-primary {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #000000 !important;
+}
+
+html.high-contrast .btn-outline {
+  border: 2px solid #000000 !important;
+  color: #000000 !important;
+}
+
+/* Screen Reader Optimizations */
+html.screen-reader-optimized button,
+html.screen-reader-optimized [role="button"],
+html.screen-reader-optimized a {
+  min-height: 44px !important;
+  min-width: 44px !important;
+}
+

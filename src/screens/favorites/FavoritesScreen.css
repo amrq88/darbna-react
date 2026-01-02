@@ -1,0 +1,51 @@
+.favorites-screen {
+  min-height: 100vh;
+  background-color: #F2F2F7;
+  padding: 20px;
+}
+
+.favorites-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.favorites-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: #000;
+}
+
+.favorites-empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: #8E8E93;
+}
+
+.favorites-empty p {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.favorites-empty-description {
+  font-size: 14px;
+  color: #8E8E93;
+}
+
+/* Dark Mode */
+html.dark-mode .favorites-screen {
+  background-color: #1a1a1a;
+}
+
+html.dark-mode .favorites-title {
+  color: #ffffff;
+}
+
+html.dark-mode .favorites-empty {
+  color: #cccccc;
+}
+
+html.dark-mode .favorites-empty-description {
+  color: #8E8E93;
+}
+

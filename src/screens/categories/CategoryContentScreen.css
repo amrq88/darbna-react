@@ -1,0 +1,27 @@
+.category-content-screen {
+  min-height: 100vh;
+  background-color: #F2F2F7;
+  padding: 20px;
+}
+
+.category-content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.category-content-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: #000;
+}
+
+/* Dark Mode */
+html.dark-mode .category-content-screen {
+  background-color: #1a1a1a;
+}
+
+html.dark-mode .category-content-title {
+  color: #ffffff;
+}
+

@@ -1,0 +1,144 @@
+{
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "rememberMe": "Remember Me",
+    "forgotPassword": "Forgot Password?",
+    "dontHaveAccount": "Don't have an account? Register",
+    "alreadyHaveAccount": "Already have an account? Login",
+    "name": "Name",
+    "confirmPassword": "Confirm Password",
+    "phoneNumber": "Phone Number",
+    "nationality": "Nationality",
+    "gender": "Gender",
+    "country": "Country",
+    "city": "City",
+    "consentGiven": "I agree to the terms and conditions"
+  },
+  "home": {
+    "title": "Home",
+    "featured": "Featured Content",
+    "recent": "Recent Content",
+    "categories": "Categories"
+  },
+  "categories": {
+    "title": "Categories",
+    "allCategories": "All Categories",
+    "featured": "Featured Categories"
+  },
+  "content": {
+    "title": "Content",
+    "description": "Description",
+    "video": "Video",
+    "download": "Download",
+    "addToFavorites": "Add to Favorites",
+    "removeFromFavorites": "Remove from Favorites",
+    "rateContent": "Rate this content",
+    "views": "views",
+    "downloads": "downloads",
+    "ratings": "ratings"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search for content...",
+    "noResults": "No results found",
+    "results": "results found"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "No favorites yet",
+    "emptyDescription": "Start adding content to your favorites"
+  },
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit Profile",
+    "changePassword": "Change Password",
+    "logout": "Logout",
+    "stats": "Statistics",
+    "totalViews": "Total Views",
+    "totalDownloads": "Total Downloads",
+    "totalFavorites": "Total Favorites",
+    "totalRatings": "Total Ratings",
+    "userInformation": "User Information",
+    "name": "Name",
+    "namePlaceholder": "Enter your name",
+    "email": "Email",
+    "emailHint": "Email cannot be changed",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+962791234567",
+    "age": "Age",
+    "agePlaceholder": "Enter your age",
+    "dateOfBirth": "Date of Birth",
+    "gender": "Gender",
+    "selectGender": "Select Gender",
+    "nationality": "Nationality",
+    "nationalityPlaceholder": "Jordanian",
+    "country": "Country",
+    "countryPlaceholder": "Jordan",
+    "city": "City",
+    "cityPlaceholder": "Amman",
+    "address": "Address",
+    "addressPlaceholder": "Enter your address",
+    "employmentStatus": "Employment Status",
+    "selectEmployment": "Select Employment Status",
+    "employment": {
+      "employed": "Employed",
+      "unemployed": "Unemployed"
+    },
+    "educationLevel": "Education Level",
+    "selectEducation": "Select Education Level",
+    "education": {
+      "Non-Educated": "Non-Educated",
+      "High School": "High School",
+      "University Bachelor": "University Bachelor",
+      "College": "College",
+      "Master's Degree": "Master's Degree",
+      "PhD": "PhD",
+      "Diploma": "Diploma",
+      "Tawjihi": "Tawjihi"
+    },
+    "hasDisability": "Has Disability",
+    "disabilityType": "Disability Type",
+    "selectDisabilityType": "Select Disability Type",
+    "disability": {
+      "physical": "Physical",
+      "sensory": "Sensory",
+      "intellectual": "Intellectual",
+      "mental": "Mental"
+    },
+    "errors": {
+      "nameRequired": "Name is required",
+      "invalidAge": "Age must be between 1 and 120"
+    },
+    "notFound": "User not found",
+    "accessibility": {
+      "title": "Accessibility Settings",
+      "darkMode": "Dark Mode",
+      "highContrast": "High Contrast",
+      "fontSize": "Font Size",
+      "fontSizeOptions": {
+        "small": "Small",
+        "medium": "Medium",
+        "large": "Large",
+        "extra-large": "Extra Large"
+      },
+      "screenReader": "Screen Reader",
+      "increaseFontSize": "Increase font size",
+      "decreaseFontSize": "Decrease font size",
+      "fontSizeDescription": "Make the text on screen smaller or larger."
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back"
+  }
+}
+

@@ -1,0 +1,27 @@
+.categories-screen {
+  min-height: 100vh;
+  background-color: #F2F2F7;
+  padding: 20px;
+}
+
+.categories-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.categories-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: #000;
+}
+
+/* Dark Mode */
+html.dark-mode .categories-screen {
+  background-color: #1a1a1a;
+}
+
+html.dark-mode .categories-title {
+  color: #ffffff;
+}
+

@@ -1,0 +1,24 @@
+.category-grid {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.category-grid-empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: #8E8E93;
+}
+
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
